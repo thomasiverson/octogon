@@ -1,6 +1,6 @@
 {
   "source": "GitHub Copilot - Models and pricing (https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "billingModel": "usage-based (effective 2026-06-01)",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -245,15 +245,15 @@
     },
     "gemini-4-argon": {
       "provider": "Google",
-      "input": 2,
-      "cachedInput": 0.1,
-      "output": 10
+      "input": 4,
+      "cachedInput": 0.2,
+      "output": 20
     },
     "gemini-4-carbon": {
       "provider": "Google",
-      "input": 2,
-      "cachedInput": 0.1,
-      "output": 10
+      "input": 4,
+      "cachedInput": 0.2,
+      "output": 20
     },
     "gemini-4-hydrogen": {
       "provider": "Google",
